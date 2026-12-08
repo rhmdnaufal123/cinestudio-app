@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BE_lvqqe.js","./index-D5DsAGj8.js","./rolldown-runtime-XKyaHtl9.js","./materials-BSZpLnIK.js","./materials-DPTfehwF.js","./preload-helper-DclECHGd.js","./index-DMedrN-z.css"])))=>i.map(i=>d[i]);
-import{i as e}from"./index-D5DsAGj8.js";import{t}from"./preload-helper-DclECHGd.js";var n=e(`ScreenOrientation`,{web:()=>t(()=>import(`./web-BE_lvqqe.js`).then(e=>new e.ScreenOrientationWeb),__vite__mapDeps([0,1,2,3,4,5,6]),import.meta.url)});export{n as ScreenOrientation};
