@@ -1,0 +1,2 @@
+Photo-scanned PBR textures from Poly Haven (https://polyhaven.com), licensed CC0 (public domain).
+Converted to WebP: albedo (sRGB), normal (OpenGL, +Y), orm (R = ambient occlusion, G = roughness).
