@@ -1,0 +1,20 @@
+{
+  "name": "CINESTUDIO 2 — Virtual Filmmaking (Babylon.js)",
+  "short_name": "CINESTUDIO 2",
+  "description": "3D previs & storyboard: kamera sinematik, lampu, karakter, lokasi, timeline keyframe.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0a0c13",
+  "theme_color": "#0a0c13",
+  "categories": ["photo", "productivity", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

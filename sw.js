@@ -14,6 +14,8 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  // CINESTUDIO 2 lives in ./v2/ with its own worker: never answered (or cached) by this one
+  if (new URL(req.url).pathname.startsWith(new URL('./v2/', self.registration.scope).pathname)) return;
   if (req.mode === 'navigate') {
     // the page: fresh when online, the cached app when offline
     e.respondWith(fetch(req).then((r) => { const copy = r.clone(); caches.open(CACHE).then((c) => c.put('./', copy)); return r; }).catch(() => caches.match('./', { ignoreSearch: true, ignoreVary: true })));
