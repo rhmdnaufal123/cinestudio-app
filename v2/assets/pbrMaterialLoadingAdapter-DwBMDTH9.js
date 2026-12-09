@@ -1,0 +1,1 @@
+export{PBRMaterialLoadingAdapter}from"./2.0-f3ZhbJJP.js";
