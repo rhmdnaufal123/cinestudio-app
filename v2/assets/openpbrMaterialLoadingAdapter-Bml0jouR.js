@@ -1,1 +1,0 @@
-export{OpenPBRMaterialLoadingAdapter}from"./2.0-Dpxwv0Vf.js";
